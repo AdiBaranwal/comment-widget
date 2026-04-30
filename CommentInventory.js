@@ -3,9 +3,9 @@ import _uniqueId from 'lodash/uniqueId';
 import Comment from './Comment';
 import styles from './styles.scss';
 
-const CommentInventory = ({ commentList }) => {
+const CommentInventory = () => {
   const [inputText, setInputText] = useState('');
-  const [commentData, setCommentData] = useState(commentList);
+  const [commentData, setCommentData] = useState([]);
 
   useEffect(() => {
     console.log('mounted');
